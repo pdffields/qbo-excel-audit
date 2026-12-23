@@ -1,0 +1,29 @@
+{
+  "name": "qbo-excel-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to audit QuickBooks .qbo and .ofx bank statements for INTU.BID validity, duplicate FITIDs, BigInt cent totals, and Excel formula injection before spreadsheet conversion.",
+  "bin": {
+    "qbo-excel-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "qbo",
+    "quickbooks",
+    "excel",
+    "ofx",
+    "accounting",
+    "audit",
+    "bookkeeping",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/qbo-to-excel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/qbo-excel-audit.git"
+  }
+}
